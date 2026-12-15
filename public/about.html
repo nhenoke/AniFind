@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AniFind - About</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <img src="AniFind.png" alt="AniFind" />
+        </a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <i class="bi bi-house" aria-hidden="true"></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a href="favorites.html">
+                        <i class="bi bi-heart" aria-hidden="true"></i> Favorites
+                    </a>
+                </li>
+                <li>
+                    <a href="about.html" class="active" aria-current="page">
+                        <i class="bi bi-info-circle" aria-hidden="true"></i> About
+                    </a>
+                </li>
+                <li>
+                    <a href="help.html">
+                        <i class="bi bi-question-circle" aria-hidden="true"></i> Help
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h1><i class="bi bi-info-circle" aria-hidden="true"></i> About AniFind</h1>
+            <p>Discover anime without having to search across multiple websites.</p>
+        </section>
+        <section class="info-box">
+            <h2>What is AniFind?</h2>
+            <p>AniFind is a web application that helps users discover anime, compare scores and genres, view details, and save titles they want to watch later.</p>
+            <h2>Why was it created?</h2>
+            <p>With thousands of anime available, choosing a new show can be difficult. AniFind puts search, filters, and useful information in one place.</p>
+            <h2>Key Features</h2>
+            <div class="feature-grid">
+                <div>
+                    <h3><i class="bi bi-search" aria-hidden="true"></i> Search Anime</h3>
+                    <p>Find titles or browse by genre.</p>
+                </div>
+                <div>
+                    <h3><i class="bi bi-eye" aria-hidden="true"></i> View Details</h3>
+                    <p>See scores, episodes, status, and synopses.</p>
+                </div>
+                <div>
+                    <h3><i class="bi bi-heart" aria-hidden="true"></i> Save Favorites</h3>
+                    <p>Keep track of anime you want to watch.</p>
+                </div>
+                <div>
+                    <h3><i class="bi bi-compass" aria-hidden="true"></i> Explore Anime</h3>
+                    <p>Browse top-ranked and currently airing titles.</p>
+                </div>
+            </div>
+            <h2>Technologies Used</h2>
+            <p>HTML, CSS, JavaScript, Node.js, Express, Supabase, Swiper, SweetAlert2, Bootstrap Icons, and Vercel.</p>
+            <p>Anime information comes from the <a href="https://api.tenrai.org/documentation" target="_blank" rel="noopener">Tenrai API</a>, an unofficial API for MyAnimeList data. AniFind does not stream episodes.</p>
+        </section>
+        <p class="easter-egg">
+            Made with JavaScript, a love for anime, and a little extra pizzazz.
+            <img src="pizza.svg" alt="Pizza" />
+        </p>    
+    </main>
+    <footer>AniFind | INST377 Final Project</footer>
+</body>
+</html>

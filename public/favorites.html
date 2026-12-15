@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AniFind - Favorites</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="anime.js" defer></script>
+    <script src="favorites.js" defer></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <img src="AniFind.png" alt="AniFind" />
+        </a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <i class="bi bi-house" aria-hidden="true"></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a href="favorites.html" class="active" aria-current="page">
+                        <i class="bi bi-heart" aria-hidden="true"></i> Favorites
+                    </a>
+                </li>
+                <li>
+                    <a href="about.html">
+                        <i class="bi bi-info-circle" aria-hidden="true"></i> About
+                    </a>
+                </li>
+                <li>
+                    <a href="help.html">
+                        <i class="bi bi-question-circle" aria-hidden="true"></i> Help
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h1><i class="bi bi-heart-fill" aria-hidden="true"></i> My Favorite Anime</h1>
+            <p>Your saved anime will appear here.</p>
+        </section>
+        <section>
+            <p id="favoriteStatus" class="status" role="status">Loading favorites...</p>
+            <!-- Displays saved anime from Supabase -->
+            <div id="favoriteAnime" class="anime-grid"></div>
+        </section>
+    </main>
+    <footer>AniFind | INST377 Final Project</footer>
+</body>
+</html>
