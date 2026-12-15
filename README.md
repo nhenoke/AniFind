@@ -3,6 +3,10 @@
 
 AniFind is a website that allows people to find and choose anime. Users can search for anime by name, filter by genre, browse top-ranked and currently airing anime, view information about each title, and add anime to a favorites list for easy access. The site uses the Tenrai API for anime information and Supabase for storing favorites.
 
+## Live Website
+
+https://ani-find-eight.vercel.app
+
 ## Target Browsers
 
 The site is designed for current versions of Google Chrome, Safari, Microsoft Edge, and Firefox on desktop. The layout also adapts to smaller screens, including Safari on iOS and Chrome on Android. HTTPS (or localhost) and browser storage are required for the favorites feature.
